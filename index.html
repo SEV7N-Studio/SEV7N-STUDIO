@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEVN STUDIO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+    <nav class="navbar">
+    <div class="nav-left">
+        <!-- Hamburger Icon -->
+        <div class="hamburger" id="hamburger">&#9776;</div>
+        <ul id="nav-links">
+        <li><a href="#games">Games</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#donate">Donate</a></li>
+        </ul>
+    </div>
+    <div class="nav-right">
+        <img src="logo.png" alt="My Logo" class="logo">
+    </div>
+    </nav>
+
+
+  <!-- Games Section -->
+  <section id="games" class="games-section">
+    <h1>SEV7N STUDIO</h1>
+    <div class="games-grid">
+      <!-- Game 1 -->
+      <div class="game-card">
+        <img src="game1img.png" alt="Amazeeng Game">
+        <h2>Amazeeng Game</h2>
+        <a href="https://drive.google.com/uc?export=download&id=1g5muK8xazWAB6P3-w6kGfYynfzkV9EcO" class="download-btn">Download</a>
+      </div>
+      <!-- Game 2 -->
+      <div class="game-card">
+        <img src="CS.png" alt="Game 2">
+        <h2>Another Game</h2>
+        <!--<a href="https://drive.google.com/uc?export=download&id=1g5muK8xazWAB6P3-w6kGfYynfzkV9EcO" class="download-btn">Download</a>-->
+      </div>
+      <!-- Add more games here -->
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <h1>About Me</h1>
+    <p>
+    Hi! I’m <strong>Senvenizer Valles</strong>, a passionate student from 
+    <strong>Mapúa Malayan Colleges</strong>, currently pursuing a degree in 
+    <strong>BS Information Technology, major in Entrepreneurship Technology</strong>.  
+    I’m from <strong>San Antonio, Labo, Camarines Norte</strong>, and I enjoy creating games that blend fun and creativity.  
+    This website serves as my personal gallery, where I share the projects I’ve worked on.</p>
+    <p>Do you want to learn how to make games using Scratch? Or do you want your child to learn scratch? Just click the link to learn more about
+        scratch👉.<a href="https://scratch.mit.edu/" target="_blank">Check out Scratch!</a> Then click my facebook page link and send me a message using messenger👉.<a href="https://www.facebook.com/profile.php?id=61579095011885" target="_blank">Send me a message!</a></p>  
+    <p>Your feedback means a lot—it helps me improve and grow as a developer!</p>
+    <p>Feel free to reach out if you have any questions or suggestions!💖</p>
+  </section>
+
+  <!-- Donate Section -->
+<section id="donate" class="donate-section">
+  <h1>Donate</h1>
+  <p>If you enjoy my games, you can support me by scanning the QR code below 💖</p>
+  <div class="donate-qr">
+    <img src="gcash.png" alt="Donate QR Code">
+  </div>
+</section>
+
+  <!-- Comments Section -->
+  <section id="comments" class="comments-section">
+    <h1>Feedback</h1>
+    <form id="commentForm">
+      <textarea id="commentInput" placeholder="Write your feedback here..." required></textarea>
+      <button type="submit">Post Comment</button>
+    </form>
+    <div id="commentList"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
